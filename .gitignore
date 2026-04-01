@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Runtime artifacts created when AgentFiles is active in a project
+# (these live in the consuming project, not in this repo)
+.agentfiles/
+project.md
+
